@@ -1,0 +1,149 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>My Roblox Portfolio</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  header {
+    background-color: #202225;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #00bfff;
+    text-shadow:
+      0 0 8px #00bfff,
+      0 0 20px #00bfff80;
+  }
+
+  header p {
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+    color: #bbbbbb;
+  }
+
+  .projects {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 3rem;
+    flex-grow: 1;
+  }
+
+  .project-card {
+    background-color: #2c2f33;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow:
+      0 0 20px rgba(0, 191, 255, 0.7),
+      0 0 30px rgba(0, 191, 255, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+  }
+
+  .project-card:hover {
+    transform: scale(1.02);
+    box-shadow:
+      0 0 25px #00bfff,
+      0 0 40px #00bfffaa;
+  }
+
+  .project-info {
+    padding: 1.5rem;
+  }
+
+  .project-info h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.5rem;
+    color: #00bfff;
+    text-shadow:
+      0 0 5px #00bfff,
+      0 0 12px #00bfff80;
+  }
+
+  .project-info p {
+    color: #ccc;
+  }
+
+  .project-info a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #00bfff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+  }
+
+  .project-info a:hover {
+    background-color: #008ecc;
+  }
+
+  footer {
+    background-color: #202225;
+    text-align: center;
+    padding: 1.2rem 0;
+    font-size: 1rem;
+    color: #66ccff;
+    text-shadow:
+      0 0 6px #66ccff,
+      0 0 14px #66ccff,
+      0 0 18px #00bfff,
+      0 0 26px #00bfff;
+    box-shadow: 0 -4px 20px rgba(0, 191, 255, 0.6);
+    user-select: none;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+
+  @media (max-width: 800px) {
+    .projects {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <h1>My Roblox Portfolio</h1>
+    <p>been scripting with lua for 1 year. Here are some of my released projects.</p>
+  </header>
+
+  <section class="projects">
+    <div class="project-card">
+      <div class="project-info">
+        <h2>Steal a Toaster</h2>
+        <p>A game inspired by "steal a brainrot" features the same mechanics (still unfinished)</p>
+        <a href="https://www.roblox.com/games/94227299214228/Steal-a-toaster" target="_blank">View Game</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-info">
+        <h2>Build a Pizza Tower to Heaven</h2>
+        <p>This game you have to build a pizza tower to heaven features mobile support and uses a grid building system</p>
+        <a href="https://www.roblox.com/games/91652572472344/Build-a-pizza-tower-to-heaven-Release" target="_blank">View Game</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    What I don't do: I don't do physics based systems.
+  </footer>
+</body>
+</html>
